@@ -1,0 +1,4 @@
+Welcome to the Atividade2 wiki!
+O projeto tem como objetivo realizar um programa para funcionamento de equipamentos tecnológicos de suporte avançado para reabilitações de pessoas com algum tipo de alteração na marcha e/ou lesão medular que impossibilite a marcha. 
+Existem diferentes instrumentos para que auxiliam nas sessões de reabilitação desses sujeitos, dentre eles, o Lokomat e Zero G. O Lokomat funciona como um exoesqueleto, conferindo suporte de velocidade, força e amplitude do movimento previamente programados aos sujeitos sem marcha.
+Já o zero G, funciona como um simulador de gravidade negativa e um dispositivo de suspensão do paciente, possibilitando o paciente com alteraçaõ de marcha vencer a força da gravidade e auxiliar no treino de reabilitação motora.
